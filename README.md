@@ -15,4 +15,4 @@ For about five years I've been the sole programmer on an undisclosed mobile RTS 
 
 ## Contact
 - Email: staykov.deyan@gmail.com
-- Portfolio: https://justaccepttheusername.github.io (coming soon)
+- Portfolio: https://justaccepttheusername.github.io
